@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cfc-navy: #0a1a3c;
+  --cfc-blue: #1d63ed;
+  --cfc-cyan: #00b4d8;
+  --cfc-purple: #7c3aed;
+  --cfc-bg: #f6f9ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--cfc-navy);
+  background: linear-gradient(180deg, #f5f8ff 0%, #ffffff 48%, #f4f8ff 100%);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle dot-grid pattern matching design mockups */
+.cfc-dot-grid {
+  background-image: radial-gradient(
+    rgba(59, 130, 246, 0.22) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 14px 14px;
+}
+
+/* Primary gradient pill buttons */
+.cfc-btn-blue {
+  background: linear-gradient(135deg, #1d63ed 0%, #00b4d8 100%);
+  color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.cfc-btn-blue:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -8px rgba(29, 99, 237, 0.45);
+  filter: brightness(1.04);
+}
+
+.cfc-btn-purple {
+  background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+  color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.cfc-btn-purple:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -8px rgba(124, 58, 237, 0.45);
+  filter: brightness(1.04);
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #1d63ed !important;
+}
+
+/* Hide scrollbars cleanly for horizontal sliders */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

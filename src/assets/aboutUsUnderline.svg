@@ -1,0 +1,15 @@
+<svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="150"
+          height="17"
+          viewBox="0 0 256 17"
+          fill="none"
+          className="w-28 sm:w-32 md:w-36 text-center mx-auto relative top-0"
+        >
+          <path
+            d="M3 13.7817C3 13.7817 266.415 -10.4771 252.465 13.7817"
+            stroke="#00BEBE"
+            strokeWidth="8"
+            strokeLinecap="round"
+          />
+        </svg>

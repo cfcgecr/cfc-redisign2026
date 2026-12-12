@@ -1,0 +1,15 @@
+.achievement {
+  display: flex;
+}
+
+.number {
+  font-family: var(--stylish-font);
+  color: var(--primary-green);
+}
+.number::after {
+  content: "+";
+}
+
+.stylishFont {
+  font-family: var(--stylish-font);
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "id": 1,
+    "name": "Alumni Talks",
+    "date": " 08/04/23",
+    "time": "10:00 AM to 10:00 PM",
+    "content": [
+      {
+        "title": "Alumni Talks",
+        "content": " This one of the most informative session where all our women guest speaker gave us a Brief detail about various field and also we got to learn various things from their journey and their life story which motivates us do to better in future and this session was also interactive one where we are able to communicate with the all our speaker and clear all our doubts.."
+      }
+    ],
+    "location": "GEC Auditorium",
+    "speakers": [
+      "Heena Sheikh(Canva Creator ,canvassador and Content creator)",
+      "Tejaswini tikariha(Android Developer,Codenicely )",
+      "Ranjeeta Priyadarshini(Founder Mahila Vakil) ",
+      "Shreena yadav(Consultant, Mastercard ) ,",
+      "Amrita Mishra(UI/UX Designer ,Jio) ,",
+      "Monica Gharat(Naturopathy And yoga therapist ))"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Webverse",
+    "date": " 01/09/23 to 07/09/23",
+    "time": "07:00 PM",
+    "content": [
+      {
+        "title": "A Web Development Bootcamp",
+        "content": "Whether you're an ambitious coding enthusiast or a creative mind eager to craft digital experiences. This program is specially designed to equip you with the skills and insights needed to flourish in the dynamic landscape of web creation. Having industry experts and content creators presence will significantly enhance your knowledge."
+      }
+    ],
+    "location": "Online Event"
+  },
+  {
+    "id": 3,
+    "name": "Smart India Hackathon 2023",
+    "date": " 15/09/23 to 30/09/23",
+    "time": "10:00 AM to 10:00 PM",
+    "content": [
+      {
+        "title": "Smart India Hackathon 2023",
+        "content": "The Smart India Hackathon is a nationwide initiative fostering technological innovation through collaborative problem-solving competitions. "
+      }
+    ],
+    "location": "C-212"
+  },
+  {
+    "id": 4,
+    "name": " Workshop on App Development",
+    "date": " 13/12/23",
+    "time": "02:00 PM to 05:00 PM",
+    "content": [
+      {
+        "title": " Workshop on Mobile App Development using Android",
+        "content": " Get the opportunity to learn from Prof P.R. Pardhi (Asst. Professor at RCOEM, Nagpur) and learn various topics related to Android Development."
+      }
+    ],
+    "location": "C-205",
+    "learning": [
+      {
+        "title": "Topics covered in the workshop",
+        "li": [
+          "Basic components of an Android application",
+          "Life cycle methods of Android application components",
+          "Basics of event handling in Android",
+          "Basics of UI design in Android",
+          "Demonstrate basic applications using an integrated development environment (IDE)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": " Workshop on Blockchain Technology",
+    "date": " 13/12/23",
+    "time": "10:30 AM to 01:30 PM",
+    "content": [
+      {
+        "title": "Workshop on Blockchain and its Applications guided by Dr. A. R. Raipurkar",
+        "content": "Don't miss out the chance to learn the conceptual understanding of blockchain technology and how it can be used in Web 3.0. "
+      }
+    ],
+    "location": "C-205",
+    "learning": [
+      {
+        "title": "Topics covered in the workshop",
+        "li": [
+          "Overview of Blockchain",
+          "Blockchain Use cases and real life examples",
+          "Peer to Peer Network",
+          "Types of Blockchain Platform",
+          "Blockchain Demo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Career in Data Engineering",
+    "date": "11/03/24",
+    "time": "10:30 AM",
+    "content": [
+      {
+        "title": "Seminar on Future Prospects of Career in Data Engineering",
+        "content": "Join us for an enlightening seminar with our speakers, Dr.Sreejit Panicker(Training Head) & Ms.Kuhu Sharma (Senior Executive HR) at Techment Technology, diving deep into the evolving world of Data Engineering. "
+      },
+      {
+        "title": "1.Sreejit Panicker( Date - 11/03/24)",
+        "content": "The evolving role of Data Engineers in the tech ecosystem. Insights into the latest tools and technologies in data engineering."
+      },
+      {
+        "title": "2.Kuhu Sharma( Date -11/03/24)",
+        "content": "Career opportunities and pathways in data engineering. Networking opportunities with professionals and enthusiasts."
+      }
+    ],
+    "location": "C-212",
+    "learning": [
+      {
+        "title": "Session Outcomes:",
+        "li": [
+          "Introduction to Data Engineers",
+          "Career Prospects in Data Engineering",
+          "Skills and Qualifications",
+          "Real-world Applications of Data Engineering",
+          "Career Pathways"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": " Web Development Workshop ",
+    "date": " 16/03/24",
+    "time": "02:30 PM onwards",
+    "content": [
+      {
+        "title": " Dive into the World of Web Development: A Comprehensive Workshop for Beginners ",
+        "content": " This event is designed to make you learn HTML, CSS, JavaScript basics, dive into a project and to explore new opportunities in the field of web development. During the session, participants will engage in interactive learning sessions and gain practical experience through a hands-on project."
+      }
+    ],
+    "location": "C-304",
+    "learning": [
+      {
+        "title": "Topics covered in the workshop",
+        "li": [
+          "Basics of Web Technologies",
+          "Introduction to JavaScript",
+          "Fundamentals of HTML & CSS",
+          "Hands-on Project Guidance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Build with AI",
+    "date": "23/03/24",
+    "time": "10:00 AM to 10:00 PM",
+    "content": [
+      {
+        "title": "Unlocking Imagination through Code: ",
+        "content": "Unlocking Imagination through Code: Where Creativity Meets Algorithms in the Ultimate Coding Showdown! A 12 hour intra-college coding contest, with engaging challenges that cover a range of topics and difficulty levels where you get a platform to demonstrate your problem solving skills and creativity under pressure."
+      }
+    ],
+    "location": "C-212",
+    "learning": [
+      {
+        "title": "Topics to be covered in the session",
+        "li": [
+          "Basics of AI",
+          "Introduction to Machine Learning",
+          "Fundamentals of Neural Networks",
+          "Hands-on Project Guidance"
+        ]
+      }
+    ]
+  }
+]
