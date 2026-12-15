@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { FiArrowRight, FiMenu, FiX } from "react-icons/fi";
-import cfcImg from "../assets/cfc_full_logo.svg";
+import cfcIcon from "../assets/cfc.svg";
 
 const navLinks = [
   { name: "About", link: "/#about", match: "about" },
@@ -77,15 +77,19 @@ function Nav() {
           <Link
             href="/"
             prefetch={true}
-            className="flex items-center shrink-0 rounded-xl py-1 focus:outline-none"
+            className="group flex items-center gap-2.5 shrink-0 rounded-xl py-1 focus:outline-none"
             aria-label="Code For Community Home"
           >
             <Image
-              src={cfcImg}
-              alt="Code For Community"
-              className="h-9 sm:h-10 w-auto object-contain"
+              src={cfcIcon}
+              alt=""
+              className="cfc-logo-spin h-9 w-9 sm:h-10 sm:w-10 object-contain shrink-0"
               priority
             />
+            <span className="flex flex-col text-left leading-[1.08] font-extrabold tracking-tight text-[#0046A6] text-[13px] sm:text-sm">
+              <span>CODE FOR</span>
+              <span>COMMUNITY</span>
+            </span>
           </Link>
 
           {/* Desktop Navigation Links */}

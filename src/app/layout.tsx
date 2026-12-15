@@ -3,9 +3,9 @@ import "../styles/globals.css";
 import Footer from "@/components/footer";
 
 export const metadata = {
-  title: "Code For Community | GEC Raipur",
+  title: "Code For Community | CGIT Raipur",
   description:
-    "Code For Community is a student-led developer community at GEC Raipur dedicated to learning, collaboration, and building impactful technology together.",
+    "Code For Community is a student-led developer community at CGIT Raipur (Chhattisgarh Institute of Technology) dedicated to learning, collaboration, and building impactful technology together.",
 };
 
 export default function RootLayout({

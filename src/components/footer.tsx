@@ -63,11 +63,11 @@ function Footer() {
             </Link>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-sm">
               Unlocking Possibilities Through Code: Join Code For Community at
-              GEC Raipur and grow with passionate developers.
+              CGIT Raipur and grow with passionate developers.
             </p>
             <div className="flex items-center gap-2 text-xs sm:text-sm text-blue-200">
               <FiMapPin className="w-4 h-4 text-[#00B4D8] shrink-0" />
-              <span>Government Engineering College, Raipur</span>
+              <span>Chhattisgarh Institute of Technology, Raipur</span>
             </div>
             <div className="flex items-center gap-3 pt-1">
               <Link
@@ -181,7 +181,7 @@ function Footer() {
             © {new Date().getFullYear()} Code For Community. All rights
             reserved.
           </p>
-          <p>Built by Code For Community • GEC Raipur</p>
+          <p>Built by Code For Community • CGIT Raipur</p>
         </div>
       </div>
     </div>

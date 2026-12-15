@@ -44,7 +44,7 @@ export default function MessageFaculty() {
         eyebrow="Words of Support"
         titlePrefix="Messages from"
         titleAccent="Faculties"
-        subtitle="Guidance and encouragement from our faculty leadership at GEC Raipur"
+        subtitle="Guidance and encouragement from our faculty leadership at CGIT Raipur"
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">

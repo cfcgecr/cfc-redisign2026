@@ -70,3 +70,20 @@ body {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+@keyframes cfcSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.cfc-logo-spin {
+  animation: cfcSpinSlow 8s linear infinite;
+}
+
+.group:hover .cfc-logo-spin {
+  animation-duration: 2.5s;
+}

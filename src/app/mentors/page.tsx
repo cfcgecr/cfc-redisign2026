@@ -40,25 +40,25 @@ const facultyMembers = [
   {
     name: "Prof. Dr. M. R. Khan",
     role: "Principal",
-    institution: "GECR",
+    institution: "CGIT Raipur",
     imgSrc: mrKhan,
   },
   {
     name: "Prof. Dr. R.H Talwaker",
     role: "HOD CSE & ET&T",
-    institution: "GECR",
+    institution: "CGIT Raipur",
     imgSrc: rhTalv,
   },
   {
     name: "Mr Ravi Kumar",
     role: "Asst. Prof. & Faculty Incharge",
-    institution: "GECR",
+    institution: "CGIT Raipur",
     imgSrc: raviKum,
   },
   {
     name: "Mr Manjit Sonwani",
     role: "Asst. Prof.",
-    institution: "GECR",
+    institution: "CGIT Raipur",
     imgSrc: manjit,
   },
 ];
@@ -317,7 +317,7 @@ function Mentors() {
           eyebrow="Alumni Network"
           titlePrefix="Our Alumni &"
           titleAccent="Past Members"
-          subtitle="Seniors and alumni guiding the next wave of developers at GEC Raipur"
+          subtitle="Seniors and alumni guiding the next wave of developers at CGIT Raipur"
         />
 
         <div className="grid select-none gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">

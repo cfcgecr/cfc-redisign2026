@@ -47,9 +47,10 @@ function AboutUs() {
             </h3>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              We are a student-led community of developers @GEC Raipur exploring
-              our paths in tech, collaborating on ideas, and building a better
-              tomorrow together.
+              We are a student-led community of developers at CGIT Raipur
+              (Chhattisgarh Institute of Technology) exploring our paths in
+              tech, collaborating on ideas, and building a better tomorrow
+              together.
             </p>
 
             {/* 3-Pillar White Card */}

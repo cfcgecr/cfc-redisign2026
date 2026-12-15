@@ -10,8 +10,8 @@ import {
   FiLayers,
   FiUsers,
 } from "react-icons/fi";
-import about1 from "../assets/about1.jpg";
-import webdevImg from "../assets/event-images/webdev.png";
+import heroCodingImg from "../assets/gall/img20.jpeg";
+import heroCommunityImg from "../assets/gall/img12.png";
 
 const JOIN_FORM_URL = "https://forms.gle/SBVYqAh1xvda9UnL7";
 
@@ -182,10 +182,10 @@ function Hero() {
             <div className="relative flex items-center justify-center w-full max-w-[520px] min-h-[260px] sm:min-h-[320px]">
               {/* Left Polaroid Card */}
               <div className="relative z-10 w-[52%] sm:w-[245px] bg-white p-2.5 sm:p-3.5 rounded-2xl shadow-card border border-blue-100/80 -rotate-6 -translate-x-4 sm:-translate-x-6 hover:rotate-0 transition-transform duration-300">
-                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-900">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-100">
                   <Image
-                    src={webdevImg}
-                    alt="Code For Community Coding Workshop"
+                    src={heroCodingImg}
+                    alt="Code For Community Collaborative Coding Session"
                     fill
                     placeholder="blur"
                     quality={80}
@@ -201,8 +201,8 @@ function Hero() {
               <div className="relative z-20 w-[54%] sm:w-[255px] bg-white p-2.5 sm:p-3.5 rounded-2xl shadow-card-hover border border-blue-100/80 rotate-6 translate-x-4 sm:translate-x-6 -translate-y-2 hover:rotate-0 transition-transform duration-300">
                 <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-100">
                   <Image
-                    src={about1}
-                    alt="Code For Community Members"
+                    src={heroCommunityImg}
+                    alt="Code For Community CGIT Raipur Members"
                     fill
                     placeholder="blur"
                     quality={80}

@@ -39,7 +39,7 @@ export function getAllEventsReversed(): EnrichedEvent[] {
       name: ev.name.trim(),
       date: ev.date.trim(),
       time: ev.time.trim(),
-      location: (ev.location || "GEC Raipur").trim(),
+      location: (ev.location || "CGIT Raipur").trim(),
       category: inferCategory(ev.name, firstTitle),
       image: idImgData[idx],
       content: ev.content || [],
